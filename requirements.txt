@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+pyarrow
+fastparquet
+google-generativeai
+python-dotenv
